@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Компьютерный Друг · ремонт телефонов и ноутбуков в Миассе</title>
+<meta name="description" content="Ремонт телефонов, ноутбуков и планшетов на бульваре Мира, 8 в Миассе. Диагностика бесплатно, цена до ремонта, гидрогелевая плёнка под ваш размер.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Компьютерный Друг">
+<meta property="og:title" content="Компьютерный Друг · ремонт телефонов и ноутбуков в Миассе">
+<meta property="og:description" content="Бульвар Мира, 8. Диагностика бесплатно, цена до ремонта, плёнка под ваш размер.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="assets/hero.webp" media="(min-width: 861px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero-m.webp" media="(max-width: 860px)" fetchpriority="high">
+<link rel="preload" as="font" href="assets/fonts/rubik-500-cyrillic.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="assets/fonts/roboto-regular.woff2" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231E4C9A'/%3E%3Cpath d='M10 23V9h4.6c3.1 0 5 1.6 5 4.2 0 2-1.2 3.4-3 3.9l3.6 5.9h-4l-3.1-5.4h-.6V23H10zm2.5-7.6h1.9c1.5 0 2.3-.8 2.3-2.1 0-1.3-.8-2-2.3-2h-1.9v4.1z' fill='%23F7F2E7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vibe.css">
+<style>
+  /* Rubik – заголовки (в наличии 500), Roboto – текст (400 и 500) */
+  @font-face { font-family: "Rubik"; font-style: normal; font-weight: 500; font-display: swap;
+    src: url(assets/fonts/rubik-500-cyrillic.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Rubik"; font-style: normal; font-weight: 500; font-display: swap;
+    src: url(assets/fonts/rubik-500-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+  @font-face { font-family: "Roboto"; font-style: normal; font-weight: 400; font-display: swap;
+    src: url(assets/fonts/roboto-regular.woff2) format("woff2"); }
+  @font-face { font-family: "Roboto"; font-style: normal; font-weight: 500; font-display: swap;
+    src: url(assets/fonts/roboto-medium.woff2) format("woff2"); }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Компьютерный Друг","description":"Ремонт телефонов, планшетов, ноутбуков и компьютеров в Миассе. Диагностика бесплатно, цена до ремонта, гидрогелевая плёнка под размер.","telephone":"+7 922 715-61-23","openingHours":"Mo-Fr 10:00-18:00","address":{"@type":"PostalAddress","streetAddress":"бульвар Мира, 8","addressLocality":"Миасс","addressRegion":"Челябинская область","addressCountry":"RU"},"areaServed":"Миасс","priceRange":"от 500 ₽","sameAs":["https://vk.ru/kompdrug"]}
+</script>
+<style>
+  /* ------------------------------------------------------------------------
+     Компьютерный Друг, Миасс. Мир: мастерская у дома – сосновая стена,
+     синяя вывеска, ярлыки на полке. Палитра и шрифты – под этот мир.
+     ------------------------------------------------------------------------ */
+  .v-page {
+    --v-canvas: #e9e1d1;
+    --v-surface: #f7f2e7;
+    --v-ink: #1a2431;
+    --v-ink-soft: #555c64;
+    --v-accent: #1e4c9a;
+    --v-accent-ink: #f4f7fc;
+    --v-warm: #9c4b16;
+    --v-night: #14213a;
+    --v-font-display: "Rubik", "Segoe UI", system-ui, sans-serif;
+    --v-font-text: "Roboto", "Segoe UI", system-ui, sans-serif;
+    --v-display-weight: 500;
+    --v-track-tight: -0.02em;
+    --v-section: 70px;
+    --v-radius: 6px;
+    --v-shadow-color: 58 44 28;
+    --v-edge: inset 0 1px 0 rgb(255 255 255 / .5);
+    --v-line: color-mix(in oklab, var(--v-ink) 18%, transparent);
+  }
+  html, body { background: #e9e1d1; }
+  .v-page { line-height: 1.62; }
+  .v-page .v-btn { justify-content: center; text-align: center; border-radius: 4px; }
+  .v-page .v-btn { font-family: var(--v-font-text); letter-spacing: .01em; }
+  /* движок красит текст кнопки в accent-ink – на светлых кнопках он невидим, возвращаем тёмный */
+  .v-page .bar a.v-btn,
+  .v-page .hero__cta a.v-btn,
+  .v-page .finish a.v-btn { color: #14213a; }
+
+  /* ---- ритм: между блоками 140 px (у закреплённых сцен – внешние поля) ---- */
+  #top { margin-bottom: 70px; }
+  #stol { margin-top: 70px; margin-bottom: 70px; }
+  /* ---- шапка: синяя плашка, как вывеска ---------------------------------- */
+  .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between;
+    gap: var(--v-4); padding: .55rem var(--v-gutter); color: var(--v-surface);
+    background: rgb(20 33 58 / .92); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    transition: box-shadow .25s var(--v-ease-out), background-color .25s var(--v-ease-out); }
+  .bar.is-scrolled { background: #14213a; box-shadow: 0 8px 24px rgb(20 33 58 / .28); }
+  .bar__mark { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; min-height: 44px;
+    font-family: var(--v-font-display); font-weight: 500; font-size: 1.05rem; letter-spacing: .01em; }
+  .bar__mark img { width: 34px; height: 34px; border-radius: 50%; background: #fff; }
+  .bar__right { display: flex; align-items: center; gap: var(--v-3) var(--v-5); }
+  .bar__tel { color: var(--v-surface); text-decoration: none; font-size: var(--v-t-sm); font-weight: 500;
+    display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; }
+  .bar .v-btn { background: var(--v-surface); color: var(--v-night); box-shadow: none; min-height: 44px; padding: .75em 1.3em; }
+  .bar .v-btn:hover { background: #fff; }
+  @media (max-width: 720px) { .bar__tel { display: none; } .bar__mark span { display: none; } }
+
+  /* ---- первый экран: верстак и синяя вывеска ----------------------------- */
+  .hero__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; }
+  .hero__shade { position: absolute; inset: 0; z-index: 2;
+    background: linear-gradient(90deg, rgb(16 27 46 / .94) 0%, rgb(16 27 46 / .78) 38%, rgb(16 27 46 / .28) 72%, rgb(16 27 46 / .45) 100%); }
+  .hero__copy { bottom: clamp(7rem, 16vh, 10rem); max-width: min(44rem, 92vw); }
+  .hero__label { color: #d9d3c5; display: block; margin-bottom: var(--v-4); }
+  .hero__copy h1 { color: #fbf8f0; font-size: clamp(2.15rem, 1.4rem + 2.9vw, 3.55rem); line-height: 1.06; max-width: 23ch; }
+  .hero__copy .v-lede { margin-top: var(--v-5); color: #e8e2d4; max-width: 46ch; }
+  .hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-5); margin-top: var(--v-6); }
+  .hero__cta .v-btn { background: #f7f2e7; color: #14213a; padding: .95em 1.7em; }
+  .hero__cta .v-btn:hover { background: #fff; }
+  .v-page .hero__viber { color: #f0ebde; font-size: var(--v-t-sm); display: inline-flex; align-items: center; min-height: 44px; gap: .4em; }
+  .hero__viber b { font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
+
+  .sign { position: absolute; z-index: 3; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; align-items: center;
+    justify-content: space-between; gap: var(--v-2) var(--v-6); padding: 1rem var(--v-gutter);
+    background: var(--v-accent); color: var(--v-accent-ink); }
+  .sign__name { font-family: var(--v-font-display); font-weight: 500; font-size: 1.05rem; letter-spacing: .01em; }
+  .sign__what { font-size: var(--v-t-sm); opacity: .92; }
+  .sign__when { font-size: var(--v-t-sm); font-weight: 500; }
+  @media (max-width: 700px) {
+    .sign { padding: .8rem var(--v-gutter); font-size: .95rem; }
+    .sign__what { display: none; }
+    .hero__copy { bottom: clamp(6.5rem, 14vh, 9rem); }
+  }
+
+  /* ---- строки боли ------------------------------------------------------- */
+  .pains { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+  .pains__rows li { padding: var(--v-5) 0; border-top: 1px solid var(--v-line); display: grid; gap: var(--v-2); }
+  .pains__rows li:last-child { border-bottom: 1px solid var(--v-line); }
+  .pains__rows h3 { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-xl); line-height: 1.12; }
+  .pains__rows p { color: var(--v-ink-soft); max-width: 52ch; }
+  .turn { margin-top: var(--v-6); padding: var(--v-5) var(--v-5); background: var(--v-accent); color: var(--v-accent-ink);
+    border-radius: 4px; display: grid; gap: var(--v-2); }
+  .turn .v-label { color: #cfd9ee; }
+  .turn p { font-size: var(--v-t-lg); line-height: 1.36; max-width: 40ch; }
+  .pains__fig { margin: 0; }
+  .pains__fig img { width: 100%; height: auto; border-radius: 4px; }
+  .pains__fig figcaption { margin-top: var(--v-3); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  @media (max-width: 860px) { .pains { grid-template-columns: 1fr; } }
+
+  /* ---- стол мастера: ярлыки на сосновой стене ---------------------------- */
+  .stol__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+  .stol__shade { position: absolute; inset: 0; z-index: 2; background: linear-gradient(90deg, rgb(18 28 46 / .95) 0%, rgb(18 28 46 / .8) 46%, rgb(18 28 46 / .5) 100%); }
+  .stol__copy { top: clamp(6rem, 16vh, 9rem); max-width: min(34rem, 90vw); color: #f7f2e7; }
+  .stol__copy .v-label { color: #cfc7b6; }
+  .stol__copy h2 { color: #fbf8f0; }
+  .stol__copy .v-lede { color: #e4ddcd; margin-top: var(--v-4); max-width: 38ch; }
+  .stol__pins { position: absolute; inset: 0; z-index: 3; }
+  .tag { position: absolute; width: 15rem; padding: .85rem 1rem .9rem 1.9rem; border-radius: 3px;
+    background: #f7f2e7; color: #1a2431; box-shadow: 0 10px 22px rgb(10 16 28 / .35);
+    font-size: var(--v-t-sm); line-height: 1.35; }
+  .tag b { display: block; font-family: var(--v-font-display); font-size: 1.08rem; font-weight: 500; margin-bottom: .12em; }
+  .tag::before { content: ""; position: absolute; left: .7rem; top: .95rem; width: 7px; height: 7px; border-radius: 50%;
+    background: var(--v-canvas); box-shadow: inset 0 1px 2px rgb(0 0 0 / .45); }
+  .tag::after { content: ""; position: absolute; left: .68rem; top: .93rem; width: 10px; height: 10px; border-radius: 50%;
+    border: 1px solid rgb(26 36 49 / .25); }
+  .tag--1 { left: 55%; top: 20%; rotate: -2.4deg; }
+  .tag--2 { left: 75%; top: 13%; rotate: 1.6deg; }
+  .tag--3 { left: 60%; top: 45%; rotate: 1.1deg; }
+  .tag--4 { left: 80%; top: 38%; rotate: -1.8deg; }
+  .tag--5 { left: 64%; top: 68%; rotate: -1.1deg; }
+  .tag--6 { left: 82%; top: 62%; rotate: 2.2deg; }
+  .stol__note { position: absolute; z-index: 3; left: var(--v-gutter); bottom: clamp(2rem, 7vh, 4rem);
+    color: #f0ebde; font-size: var(--v-t-base); max-width: 40ch; }
+  .stol__list { display: none; }
+  @media (max-width: 1100px) {
+    .stol__media { display: none; }
+    #stol [data-v-stage] { background: linear-gradient(165deg, #1a2a48 0%, #101a2c 72%); }
+    .stol__pins { display: none; }
+    .stol__note { display: none; }
+    .stol__copy { top: clamp(5rem, 13vh, 8rem); max-width: none; right: var(--v-gutter); }
+    .stol__copy .v-lede { max-width: none; }
+    .stol__list { display: grid; position: absolute; z-index: 3; left: var(--v-gutter); right: var(--v-gutter); bottom: 2rem;
+      gap: .45rem; color: #f7f2e7; font-size: var(--v-t-sm); }
+    .stol__list li { display: flex; justify-content: space-between; gap: var(--v-3); padding-bottom: .45rem;
+      border-bottom: 1px solid rgb(247 242 231 / .22); }
+    .stol__list b { font-weight: 600; }
+    .stol__list span { color: #d6cebd; text-align: right; }
+  }
+
+  /* ---- цены -------------------------------------------------------------- */
+  .prices { display: grid; grid-template-columns: 1.4fr .6fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+  .prices__cols { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); margin-top: var(--v-6); }
+  .plist h3 { font-family: var(--v-font-display); font-weight: 500; color: var(--v-accent); font-size: 1.05rem; margin-bottom: var(--v-2); }
+  .plist li { display: grid; grid-template-columns: 1fr auto; gap: .1rem var(--v-4); padding: var(--v-4) 0;
+    border-top: 1px solid var(--v-line); align-items: baseline; }
+  .plist li:last-child { border-bottom: 1px solid var(--v-line); }
+  .plist .name { font-weight: 500; line-height: 1.3; }
+  .plist .note { grid-column: 1; font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 34ch; }
+  .plist .price { grid-column: 2; grid-row: 1 / span 2; align-self: start; font-weight: 600; color: var(--v-accent);
+    white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .plist .price--ask { color: var(--v-warm); font-weight: 500; }
+  .prices__incl { margin-top: var(--v-5); font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 62ch; }
+  .prices__incl b { color: var(--v-ink); }
+  .prices__fig { margin: 0; }
+  .prices__fig img { width: 100%; border-radius: 4px; }
+  .prices__fig figcaption { margin-top: var(--v-3); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  @media (max-width: 1100px) { .prices__cols { grid-template-columns: 1fr; } }
+  @media (max-width: 860px) { .prices { grid-template-columns: 1fr; } }
+
+  /* ---- плёнка под размер: подбор шаблона --------------------------------- */
+  .film { display: grid; grid-template-columns: .95fr 1.05fr; grid-template-areas: "copy stage" "controls stage";
+    column-gap: clamp(2rem, 6vw, 4.5rem); row-gap: var(--v-5); align-items: start; }
+  .film__copy { grid-area: copy; }
+  .film__controls { grid-area: controls; }
+  .film__stage { grid-area: stage; align-self: center; }
+  .film__copy .v-lede { margin: var(--v-4) 0 0; max-width: 46ch; }
+  .film__tabs { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--v-2); }
+  .film__tabs button:nth-child(-n+3) { grid-column: span 2; }
+  .film__tabs button:nth-child(n+4) { grid-column: span 3; }
+  .film__tabs button { min-height: 44px; padding: .55em 1.1em; border-radius: 999px; border: 1px solid var(--v-line);
+    font-size: var(--v-t-sm); font-weight: 500; color: var(--v-ink); background: transparent;
+    transition: background-color .18s var(--v-ease-out), color .18s var(--v-ease-out), border-color .18s; }
+  .film__tabs button:hover { border-color: var(--v-accent); color: var(--v-accent); }
+  .film__tabs button[aria-pressed="true"] { background: var(--v-accent); border-color: var(--v-accent); color: var(--v-accent-ink); }
+  .film__out { margin-top: var(--v-5); font-size: var(--v-t-base); min-height: 3.4em; }
+  .film__out b { font-weight: 600; font-size: var(--v-t-lg); color: var(--v-accent); }
+  .film__stage { position: relative; background: #16233c; border-radius: 4px; padding: clamp(1rem, 3vw, 2rem);
+    box-shadow: 0 18px 40px rgb(28 33 48 / .28); }
+  .film__stage svg { display: block; width: 100%; height: auto; }
+  .film__stage .dash { fill: none; stroke: #8fa9d6; stroke-width: 2; stroke-dasharray: 7 6; }
+  .film__stage .solid { fill: rgb(247 242 231 / .07); stroke: #f7f2e7; stroke-width: 2.5; }
+  .film__stage text { fill: #cfd9ee; font-family: "Roboto", sans-serif; font-size: 12px; letter-spacing: .04em; }
+  .film__stage .knob { fill: none; stroke: #f7f2e7; stroke-width: 2.5; }
+  .film__stage [data-shape] { display: none; }
+  .film__stage [data-shape].is-on { display: inline; }
+  .film__cap { margin-top: var(--v-3); font-size: var(--v-t-sm); color: #cfd9ee; }
+  @media (max-width: 860px) { .film { grid-template-columns: 1fr; grid-template-areas: "copy" "controls" "stage"; gap: var(--v-5); } }
+
+  /* ---- отзывы ------------------------------------------------------------ */
+  .rev__head { display: flex; flex-wrap: wrap; gap: var(--v-5); align-items: end; justify-content: space-between; margin-bottom: var(--v-7); }
+  .rev__rating { display: flex; align-items: center; gap: var(--v-3); font-size: var(--v-t-sm); flex-wrap: wrap; }
+  .rev__num { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-2xl); line-height: 1; }
+  .rev__stars { --size: 1.05rem; display: inline-block; width: calc(var(--size) * 5); height: var(--size);
+    background: linear-gradient(90deg, var(--v-accent) calc(var(--r, 0) / 5 * 100%), rgb(26 36 49 / .2) 0);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x; }
+  .rev__stars--sm { --size: .8rem; vertical-align: middle; }
+  .rev__list { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--v-5) var(--v-6); align-items: start; }
+  .rev__item { padding-top: var(--v-4); border-top: 1px solid var(--v-line); }
+  .rev__item--tall { grid-row: span 2; }
+    .rev__text { text-wrap: pretty; }
+  .rev__meta { margin-top: var(--v-3); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .rev__meta b { color: var(--v-ink); font-weight: 600; }
+  .rev__fact { margin-top: var(--v-6); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  @media (max-width: 980px) { .rev__list { grid-template-columns: 1fr 1fr; } .rev__item--tall { grid-row: auto; grid-column: 1 / -1; } }
+  @media (max-width: 640px) { .rev__list { grid-template-columns: 1fr; } }
+
+  /* ---- как найти --------------------------------------------------------- */
+  .find { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(2rem, 6vw, 4.5rem); align-items: center; }
+  .find__fig { margin: 0; }
+  .find__fig img { width: 100%; border-radius: 4px; }
+  .find__fig figcaption { margin-top: var(--v-3); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .find__meta { margin-top: var(--v-5); display: grid; gap: var(--v-3); }
+  .find__meta span { display: grid; gap: .1em; }
+  .find__meta b { font-family: var(--v-font-display); font-weight: 500; font-size: .95rem; }
+  .find__meta a { display: inline-flex; align-items: center; min-height: 44px; }
+  @media (max-width: 860px) { .find { grid-template-columns: 1fr; } }
+
+  /* ---- финал ------------------------------------------------------------- */
+  .finish { background: var(--v-accent); color: var(--v-accent-ink); padding: 70px 0 2.5rem; }
+  .finish__in { display: grid; grid-template-columns: 1.3fr .7fr; gap: clamp(2rem, 6vw, 4rem); align-items: start; }
+  .finish h2 { color: #fff; max-width: 22ch; }
+  .finish .v-lede { color: #dbe4f5; margin-top: var(--v-4); max-width: 44ch; }
+  .finish__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); margin-top: var(--v-6); }
+  .finish .v-btn { background: #f7f2e7; color: #14213a; }
+  .finish .v-btn:hover { background: #fff; }
+  .finish__tel { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-xl); color: #fff;
+    text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+  .finish__meta { display: grid; gap: var(--v-4); font-size: var(--v-t-sm); color: #dbe4f5; }
+  .finish__meta b { display: block; color: #fff; font-weight: 600; font-size: var(--v-t-xs); letter-spacing: .06em; margin-bottom: .15em; }
+  .finish__note { margin-top: var(--v-6); font-size: var(--v-t-sm); color: #cfd9ee; max-width: 46ch; }
+  .foot { margin-top: clamp(3rem, 8vh, 5rem); padding-top: var(--v-5); border-top: 1px solid rgb(247 242 231 / .28);
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--v-3) var(--v-6); font-size: var(--v-t-xs); color: #d3dcef; }
+  @media (max-width: 860px) { .finish__in { grid-template-columns: 1fr; } }
+
+  /* ссылки-действия: цель не меньше 44 px и фокус виден на синем */
+  .rev__rating a { display: inline-flex; align-items: center; min-height: 44px; }
+  .finish__note a { display: inline-flex; align-items: center; min-height: 44px; }
+  .bar__mark { min-width: 44px; }
+  .finish :focus-visible, .bar :focus-visible { outline-color: #f7f2e7; }
+
+  @media (max-width: 860px) {
+    .pains__rows h3 { font-size: var(--v-t-lg); }
+    /* главные кнопки – на всю ширину своего блока */
+    .hero__cta .v-btn, .finish__cta .v-btn { width: 100%; }
+    .hero__cta, .finish__cta { gap: var(--v-3); }
+    .film__tabs button { padding-inline: .4em; }
+  }
+</style>
+</head>
+<body>
+<div class="v-page">
+  <span data-v-progress></span>
+
+  <header class="bar">
+    <a class="bar__mark" href="#top"><img src="assets/mark.webp" alt="" width="34" height="34"><span>Компьютерный Друг</span></a>
+    <nav class="bar__right" aria-label="Связаться">
+      <a class="bar__tel" href="tel:+79227156123">+7 922 715-61-23</a>
+      <a class="v-btn" href="tel:+79227156123">Позвонить мастеру</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1 · узнавание: та самая мастерская на бульваре Мира ------------------ -->
+    <section id="top" data-v-act="pin" data-v-span="2.1" aria-label="Ремонт техники в Миассе">
+      <div data-v-stage>
+        <div class="v-layer hero__media">
+          <picture>
+            <source media="(max-width: 860px)" srcset="assets/hero-m.webp" width="900" height="1013">
+            <img src="assets/hero.webp" alt="Мастерская «Компьютерный Друг»: верстак с ноутбуками и вход с синей вывеской" width="1600" height="604" fetchpriority="high">
+          </picture>
+        </div>
+        <div class="hero__shade" aria-hidden="true"></div>
+
+        <div class="v-copy v-copy--lead hero__copy" data-v-cue="0 0.86 0">
+          <span class="v-label hero__label">Миасс · бульвар Мира, 8</span>
+          <h1 class="v-display" data-v-kinetic="lines">Ремонт телефонов и ноутбуков в Миассе – диагностика бесплатно</h1>
+          <p class="v-lede">Цену говорим до ремонта, плёнку вырезаем под ваш размер. Небольшая мастерская: смотрим при вас и не держим технику неделю.</p>
+          <div class="hero__cta">
+            <a class="v-btn" href="tel:+79227156123">Позвонить мастеру</a>
+            <a class="hero__viber" href="https://viber.click/79227156123" rel="noopener">или напишите в <b>Viber</b></a>
+          </div>
+        </div>
+
+        <div class="sign" data-v-cue="0 0.86 0" data-v-rise="0">
+          <span class="sign__name">Компьютерный Друг</span>
+          <span class="sign__what">Диагностика, ремонт, настройка</span>
+          <span class="sign__when">пн–пт 10:00–18:00 · сб, вс – выходной</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 · цена бездействия и поворот --------------------------------------- -->
+    <section class="v-section" id="poka" data-v-act="flow" aria-label="Почему не в первый попавшийся сервис">
+      <div class="v-wrap pains">
+        <div data-v-in data-v-stagger="70">
+          <span class="v-label">Почему не в первый попавшийся сервис</span>
+          <h2 class="v-display v-display--lg" style="margin-top: var(--v-3)">Телефон в ремонте – это три дня без телефона</h2>
+          <ul class="pains__rows" style="margin-top: var(--v-6)">
+            <li>
+              <h3>Сказали одну цену – взяли другую</h3>
+              <p>Когда аппарат уже разобран, спорить поздно. Мы называем цену до работы и по ходу её не меняем.</p>
+            </li>
+            <li>
+              <h3>«Ремонт за три дня»</h3>
+              <p>В отзыве на Картах человеку обещали три дня в нескольких сервисах. Здесь телефон ожил за полтора часа – и отдых продолжился.</p>
+            </li>
+            <li>
+              <h3>Плёнка с пузырями и косым краем</h3>
+              <p>Гидрогелевую плёнку режем шаблоном под ваш гаджет: телефон, часы, экшен-камеру, магнитолу. 500 ₽.</p>
+            </li>
+          </ul>
+          <div class="turn">
+            <span class="v-label">Поэтому</span>
+            <p>Сначала смотрим и говорим цену – потом берём инструмент. Диагностика бесплатно.</p>
+          </div>
+        </div>
+        <figure class="pains__fig" data-v-reveal="up" data-v-reveal-at="0.1 0.5">
+          <img src="assets/phone.webp" alt="Разбитый телефон и целый рядом, вокруг отвёртки и присоска" width="992" height="741" loading="lazy" decoding="async">
+          <figcaption>Экран меняем при вас: старый отдаём, новый проверяем вместе</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3 · доказательство диапазона: ярлыки на стене мастерской ------------- -->
+    <section id="stol" data-v-act="pin" data-v-span="2.8" aria-label="Что приносят в мастерскую">
+      <div data-v-stage>
+        <div class="v-layer stol__media">
+          <img src="assets/wall-blur.webp" alt="Стена мастерской: полка с инструментом и баннер «Добро пожаловать»" width="1400" height="1026" loading="lazy" decoding="async">
+        </div>
+        <div class="stol__shade" aria-hidden="true"></div>
+
+        <div class="v-copy v-copy--top stol__copy" data-v-cue="0 1 0 0">
+          <span class="v-label">Стол мастера</span>
+          <h2 class="v-display v-display--lg" style="margin-top: var(--v-3)">Приносят всё, что включается</h2>
+          <p class="v-lede">Телефон, ноутбук, планшет, дрон, наушники. Даже гирлянду – это не шутка, а строчка из отзыва.</p>
+        </div>
+
+        <div class="stol__pins">
+          <div class="tag tag--1" data-v-cue="0.08 1 0.05 0"><b>Телефон</b>Экран 1 600 ₽ · АКБ 990 ₽</div>
+          <div class="tag tag--2" data-v-cue="0.18 1 0.05 0"><b>Ноутбук</b>Термопаста 500 ₽ · чистка</div>
+          <div class="tag tag--3" data-v-cue="0.28 1 0.05 0"><b>Планшет</b>Экран, разъёмы, кнопки</div>
+          <div class="tag tag--4" data-v-cue="0.38 1 0.05 0"><b>Дрон</b>Ремонт дронов, цену уточним</div>
+          <div class="tag tag--5" data-v-cue="0.48 1 0.05 0"><b>Наушники</b>Чиним и их</div>
+          <div class="tag tag--6" data-v-cue="0.58 1 0.05 0"><b>Гирлянда</b>Да, правда починил</div>
+        </div>
+
+        <p class="stol__note" data-v-cue="0.7 1 0 0">Если сломалось что-то ещё – приносите, посмотрим бесплатно.</p>
+
+        <ul class="stol__list">
+          <li><b>Телефон</b><span>экран 1 600 ₽, АКБ 990 ₽</span></li>
+          <li><b>Ноутбук</b><span>термопаста 500 ₽, чистка</span></li>
+          <li><b>Планшет</b><span>экран, разъёмы</span></li>
+          <li><b>Дрон</b><span>цену уточним</span></li>
+          <li><b>Наушники</b><span>чиним и их</span></li>
+          <li><b>Гирлянда</b><span>да, правда починил</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4 · выбор: цены ------------------------------------------------------ -->
+    <section class="v-section" id="ceny" data-v-act="flow" aria-label="Цены">
+      <div class="v-wrap prices">
+        <div data-v-in data-v-stagger="60">
+          <h2 class="v-display v-display--lg">Цены известны заранее</h2>
+          <p class="v-body v-soft" style="margin-top: var(--v-4)">Это прайс с карточки на Яндекс.Картах. Там он помечен «давно не обновлялось», поэтому сумму подтвердим перед ремонтом – и назовём её до работы. Детали считаем отдельно.</p>
+          <div class="prices__cols">
+            <div class="plist">
+              <h3>Ремонт</h3>
+              <ul>
+                <li><span class="name">Замена экрана</span><span class="note">Телефон, планшет, ноутбук</span><span class="price">1 600 ₽</span></li>
+                <li><span class="name">Замена аккумулятора</span><span class="note">На любом устройстве</span><span class="price">990 ₽</span></li>
+                <li><span class="name">Замена динамика</span><span class="note">На любом устройстве</span><span class="price">890 ₽</span></li>
+                <li><span class="name">Замена микрофона</span><span class="note">На любом устройстве</span><span class="price">890 ₽</span></li>
+                <li><span class="name">Термопаста и термопрокладки</span><span class="note">Ноутбук, ПК, видеокарта</span><span class="price">500 ₽</span></li>
+                <li><span class="name">Разъём зарядки, кнопки, шлейфы</span><span class="note">Зависит от модели</span><span class="price price--ask">уточнить</span></li>
+                <li><span class="name">Восстановление данных</span><span class="note">С телефона, ноутбука, карты памяти</span><span class="price price--ask">уточнить</span></li>
+              </ul>
+            </div>
+            <div class="plist">
+              <h3>Защита и мелочи</h3>
+              <ul>
+                <li><span class="name">Гидрогелевая плёнка</span><span class="note">Под любой гаджет</span><span class="price">500 ₽</span></li>
+                <li><span class="name">Плёнка по шаблону</span><span class="note">Вырежем под ваши размеры</span><span class="price">500 ₽</span></li>
+                <li><span class="name">SSD 120 или 240 ГБ с Windows</span><span class="note">С установленной системой</span><span class="price">2 500 ₽</span></li>
+                <li><span class="name">Настройка Windows и программ</span><span class="note">Чистая установка, драйверы</span><span class="price price--ask">уточнить</span></li>
+                <li><span class="name">Ремонт дронов и мониторов</span><span class="note">Диагностика бесплатно</span><span class="price price--ask">уточнить</span></li>
+              </ul>
+            </div>
+          </div>
+          <p class="prices__incl"><b>Диагностика – бесплатно.</b> Нестандартную работу оцениваем до начала и делаем только с вашего согласия.</p>
+        </div>
+        <figure class="prices__fig">
+          <img src="assets/board.webp" alt="Материнская плата крупным планом, термопаста на процессоре и термопрокладки на плате" width="1277" height="681" loading="lazy" decoding="async">
+          <figcaption>Меняем термопасту и термопрокладки – ноутбук перестаёт гудеть и греться</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 5 · фирменный ход: шаблон плёнки под гаджет --------------------------- -->
+    <section class="v-section" id="plenka" data-v-act="flow" aria-label="Плёнка под размер">
+      <div class="v-wrap film">
+        <div class="film__copy" data-v-in data-v-stagger="70">
+          <span class="v-label">Плёнка под размер</span>
+          <h2 class="v-display v-display--lg" style="margin-top: var(--v-3)">Вырезаем шаблон под ваш гаджет</h2>
+          <p class="v-lede">Гидрогелевая плёнка 500 ₽. Не делает устройство толще и восстанавливается от мелких царапин. Режем по шаблону – даже если это часы, экшен-камера или магнитола.</p>
+        </div>
+
+        <div class="film__controls" data-v-in data-v-stagger="70">
+          <div class="film__tabs" role="group" aria-label="Выберите устройство">
+            <button type="button" data-gadget="phone" data-label="Телефон" aria-pressed="true">Телефон</button>
+            <button type="button" data-gadget="tablet" data-label="Планшет" aria-pressed="false">Планшет</button>
+            <button type="button" data-gadget="watch" data-label="Часы" aria-pressed="false">Часы</button>
+            <button type="button" data-gadget="camera" data-label="Экшен-камера" aria-pressed="false">Экшен-камера</button>
+            <button type="button" data-gadget="stereo" data-label="Магнитола" aria-pressed="false">Магнитола</button>
+          </div>
+          <p class="film__out" id="film-out" aria-live="polite"><b>500 ₽</b><br>Телефон: вырежем шаблон под вашу модель и наклеим при вас.</p>
+          <p class="film__cap" style="color: var(--v-ink-soft)">Приносите устройство – подберём плёнку и наклеим без пузырей.</p>
+        </div>
+
+        <div class="film__stage" data-v-in data-v-stagger="80">
+          <svg viewBox="0 0 320 300" role="img" aria-label="Схема шаблона плёнки: контур устройства и припуск на подгиб">
+            <rect x="4" y="4" width="312" height="292" class="dash" rx="10"/>
+            <g data-shape="phone" class="is-on">
+              <rect x="112" y="34" width="96" height="204" rx="14" class="solid"/>
+              <path d="M140 46h40" class="knob"/>
+              <circle cx="160" cy="222" r="7" class="knob"/>
+            </g>
+            <g data-shape="tablet">
+              <rect x="88" y="34" width="144" height="196" rx="10" class="solid"/>
+              <circle cx="160" cy="244" r="6" class="knob"/>
+            </g>
+            <g data-shape="watch">
+              <rect x="122" y="86" width="76" height="92" rx="16" class="solid"/>
+              <path d="M140 86V44h40v42M140 178v42h40v-42" class="knob"/>
+              <circle cx="160" cy="132" r="26" class="knob"/>
+            </g>
+            <g data-shape="camera">
+              <rect x="76" y="92" width="168" height="112" rx="12" class="solid"/>
+              <circle cx="136" cy="148" r="30" class="knob"/>
+              <circle cx="136" cy="148" r="14" class="knob"/>
+              <path d="M206 116h22v22h-22z" class="knob"/>
+            </g>
+            <g data-shape="stereo">
+              <rect x="58" y="104" width="204" height="86" rx="8" class="solid"/>
+              <circle cx="98" cy="147" r="20" class="knob"/>
+              <rect x="136" y="128" width="102" height="38" rx="4" class="knob"/>
+            </g>
+            <text x="160" y="282" text-anchor="middle">КОНТУР ПОД ВАШУ МОДЕЛЬ</text>
+          </svg>
+          <p class="film__cap" style="color: #cfd9ee">Шаблон режем по контуру устройства – без «универсальных» прямоугольников.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · доверие: отзывы -------------------------------------------------- -->
+    <section class="v-section" id="otzyvy" data-v-act="flow" aria-label="Отзывы с Яндекс.Карт">
+      <div class="v-wrap">
+        <div class="rev__head" data-v-in data-v-stagger="60">
+          <h2 class="v-display v-display--md">Что пишут на Яндекс.Картах</h2>
+          <div class="rev__rating">
+            <span class="rev__num">4,5</span>
+            <span class="rev__stars" style="--r: 4.5" role="img" aria-label="рейтинг 4,5 из 5"></span>
+            <span class="v-soft">9 оценок · 8 отзывов</span>
+            <a href="https://yandex.ru/maps/org/kompyuterny_drug/221351122997/reviews/" target="_blank" rel="noopener">Читать все отзывы</a>
+          </div>
+        </div>
+
+        <ul class="rev__list" data-v-in data-v-stagger="90">
+          <li class="rev__item rev__item--tall">
+            <p class="rev__text">«Многократно обращался к мастеру по ремонту телефона + наклейка гидропленки, планшета, наушники. Отремонтировал даже гирлянду ))). Мастер честный, вежливый… Всегда рад помочь. Если у Вас есть проблема с телефоном, планшетом, компьютером, ноутбуком… Вам точно только в "Компьютерный друг"»</p>
+            <p class="rev__meta"><b>Андрей Л.</b> · 17 декабря 2025 · <span class="rev__stars rev__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
+          </li>
+          <li class="rev__item">
+            <p class="rev__text">«Приехали из другого города и у ребенка перестал включаться телефон. Позвонили в несколько сервисов ремонт в течении 3 дней. Большая благодарность мастеру, за 1,5 часа телефон был реанимирован и наш отдых был продолжен.»</p>
+            <p class="rev__meta"><b>Яна Шабловская</b> · 10 августа · <span class="rev__stars rev__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
+          </li>
+          <li class="rev__item">
+            <p class="rev__text">«Классный мастер. Небольшая мастерская с демократичными ценами… Цены озвучивают заранее или по ходу работы. Диагностика бесплатно. Вежливое общение. Широкий спектр услуг.»</p>
+            <p class="rev__meta"><b>Роман Овчаренко</b> · 13 июня · <span class="rev__stars rev__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
+          </li>
+          <li class="rev__item">
+            <p class="rev__text">«…Являюсь постоянным клиентом уже года два, и по пустякам (наклеить плёнку на телефон), и серьёзные вопросы решали (ремонт ноутбука).»</p>
+            <p class="rev__meta"><b>Игорь Панченко</b> · 11 ноября 2025 · <span class="rev__stars rev__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
+          </li>
+          <li class="rev__item">
+            <p class="rev__text">«Быстрая и качественная пленка на телефон. Делаю не первый раз.»</p>
+            <p class="rev__meta"><b>Дарья Букша</b> · 12 ноября 2025 · <span class="rev__stars rev__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
+          </li>
+        </ul>
+        <p class="rev__fact" data-v-in data-v-in-self>Отзывы с карточки на Яндекс.Картах; длинные сокращены, слова не меняли.</p>
+      </div>
+    </section>
+
+    <!-- 7 · как найти -------------------------------------------------------- -->
+    <section class="v-section" id="nayti" data-v-act="flow" aria-label="Как найти мастерскую">
+      <div class="v-wrap find">
+        <figure class="find__fig" data-v-reveal="left" data-v-reveal-at="0.12 0.46">
+          <img src="assets/facade.webp" alt="Одноэтажная пристройка с синей вывеской «Диагностика, ремонт, настройка» и красной лестницей, рядом вывеска «Красное&Белое»" width="960" height="720" loading="lazy" decoding="async">
+          <figcaption>Дом 8: пристройка с синей вывеской, вход по красной лестнице</figcaption>
+        </figure>
+        <div data-v-in data-v-stagger="70">
+          <h2 class="v-display v-display--md">Как найти</h2>
+          <p class="v-body" style="margin-top: var(--v-4)">Бульвар Мира, 8. Одноэтажная пристройка у дома, рядом магазин «Красное&Белое». Вход с улицы, по красной лестнице – мимо не пройдёте.</p>
+          <div class="find__meta">
+            <span><b>Часы</b>пн–пт 10:00–18:00, сб и вс – выходной</span>
+            <span><b>Телефон</b><a href="tel:+79227156123">+7 922 715-61-23</a></span>
+            <span><b>На карте</b><a href="https://yandex.ru/maps/org/kompyuterny_drug/221351122997/" target="_blank" rel="noopener">Карточка мастерской на Яндекс.Картах</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 · действие --------------------------------------------------------- -->
+    <section id="zayavka" data-v-act="flow" aria-label="Позвонить мастеру">
+      <div class="finish">
+        <div class="v-wrap">
+          <div class="finish__in">
+            <div data-v-in data-v-stagger="80">
+            <h2 class="v-display v-display--md">Позвоните – скажем, что с техникой и сколько это стоит</h2>
+              <p class="v-lede">Опишите словами: что случилось и какая модель. Цену назовём до ремонта, диагностика бесплатно.</p>
+              <div class="finish__cta">
+                <a class="v-btn" href="tel:+79227156123" data-v-magnet="0.2">Позвонить мастеру</a>
+                <a class="finish__tel" href="tel:+79227156123">+7 922 715-61-23</a>
+              </div>
+              <p class="finish__note">Записи онлайн нет: звоните в часы работы или пишите в Viber – <a href="https://viber.click/79227156123" rel="noopener" style="color:#fff">viber.click/79227156123</a>.</p>
+            </div>
+            <div class="finish__meta" data-v-in data-v-stagger="60">
+              <span><b>Часы</b>пн–пт 10:00–18:00, сб и вс – выходной</span>
+              <span><b>Адрес</b>Миасс, бульвар Мира, 8</span>
+              <span><b>Что чиним</b>телефоны, планшеты, ноутбуки, компьютеры, дроны, наушники</span>
+              <span><b>Ещё</b>гидрогелевая плёнка под размер, восстановление данных, SSD с Windows</span>
+            </div>
+          </div>
+
+          <footer class="foot">
+            <span>Компьютерный Друг · Миасс</span>
+            <span>Цены и отзывы – с карточки на Яндекс.Картах</span>
+            <span>Диагностика, ремонт, настройка</span>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="vibe.js"></script>
+<script>
+  // На телефоне и планшете пин «Стол мастера» короче: ярлыки скрыты, сцена не должна держать три экрана.
+  if (window.matchMedia('(max-width: 1100px)').matches) {
+    document.getElementById('stol').setAttribute('data-v-span', '1.2');
+  }
+  if (window.matchMedia('(max-width: 860px)').matches) {
+    document.getElementById('top').setAttribute('data-v-span', '1.7');
+  }
+  Vibe.mount(document.querySelector('.v-page'));
+
+  // Шапка: плотная подложка после 40 px.
+  (function () {
+    var bar = document.querySelector('.bar'), on = null;
+    function tick() { var s = window.scrollY > 40; if (s !== on) { on = s; bar.classList.toggle('is-scrolled', s); } }
+    window.addEventListener('scroll', tick, { passive: true }); tick();
+  })();
+
+  // Фирменный ход: шаблон плёнки. Выбор гаджета меняет контур и подпись.
+  (function () {
+    var tabs = document.querySelectorAll('.film__tabs button');
+    var out = document.getElementById('film-out');
+    var shapes = document.querySelectorAll('.film__stage [data-shape]');
+    var notes = {
+      phone: 'вырежем шаблон под вашу модель и наклеим при вас',
+      tablet: 'вырежем шаблон под диагональ вашего планшета',
+      watch: 'вырежем сразу на экран и на корпус',
+      camera: 'вырежем под объектив и экран экшен-камеры',
+      stereo: 'вырежем под экран магнитолы, с припуском на рамку'
+    };
+    tabs.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var g = btn.getAttribute('data-gadget');
+        tabs.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+        shapes.forEach(function (s) { s.classList.toggle('is-on', s.getAttribute('data-shape') === g); });
+        out.innerHTML = '<b>500 ₽</b><br>' + btn.getAttribute('data-label') + ': ' + notes[g] + '.';
+      });
+    });
+  })();
+</script>
+</body>
+</html>
